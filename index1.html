@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiki — Drum Kit</title>
+  <link rel="stylesheet" href="style1.css">
+  <script src="script1.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="topo__barra">
+      <h1 class="topo__titulo">Tiki</h1>
+      <span class="topo__tag">9 pads · Q–C</span>
+    </div>
+    <hr class="hr1" aria-hidden="true">
+  </header>
+
+  <main class="palco">
+    <aside class="lateral lateral--esquerda" aria-label="Atalhos de teclado">
+      <span class="lateral__eyebrow">Entrada</span>
+      <h2 class="lateral__titulo">Seu teclado</h2>
+      <p class="lateral__texto">Use Q, W, E, A, S, D, Z, X e C para disparar os pads.</p>
+    </aside>
+
+    <div class="palco__centro">
+      <section class="bateria-box" aria-label="Pads da bateria">
+        <button class="pad" type="button" data-key="keyq">Q</button>
+        <button class="pad" type="button" data-key="keyw">W</button>
+        <button class="pad" type="button" data-key="keye">E</button>
+        <button class="pad" type="button" data-key="keya">A</button>
+        <button class="pad" type="button" data-key="keys">S</button>
+        <button class="pad" type="button" data-key="keyd">D</button>
+        <button class="pad" type="button" data-key="keyz">Z</button>
+        <button class="pad" type="button" data-key="keyx">X</button>
+        <button class="pad" type="button" data-key="keyc">C</button>
+      </section>
+
+      <form class="composicao" role="group" aria-label="Compositor de sequência">
+        <label class="sr-only" for="sequencia">Sequência de notas</label>
+        <input
+          id="sequencia"
+          type="text"
+          placeholder="Faça uma composição (ex.: q w e s)..."
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button class="btn-tocar" type="submit">Tocar</button>
+      </form>
+    </div>
+
+    <aside class="lateral lateral--direita" aria-label="Monitor de áudio">
+      <span class="lateral__eyebrow">Monitor</span>
+      <h2 class="lateral__titulo">Seu som</h2>
+      <p class="lateral__texto" data-som-status aria-live="polite">Pronto para tocar</p>
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    <span class="rodape__marca">Tiki</span>
+    <span class="rodape__sep" aria-hidden="true">·</span>
+    <p class="rodape__nota">Estúdio de bolso · Sem dependências</p>
+
+    <audio id="keyq" src="sounds/keyq.mp3"></audio>
+    <audio id="keyw" src="sounds/keyw.mp3"></audio>
+    <audio id="keye" src="sounds/keye.mp3"></audio>
+    <audio id="keya" src="sounds/keya.mp3"></audio>
+    <audio id="keys" src="sounds/keys.mp3"></audio>
+    <audio id="keyd" src="sounds/keyd.mp3"></audio>
+    <audio id="keyz" src="sounds/keyz.mp3"></audio>
+    <audio id="keyx" src="sounds/keyx.mp3"></audio>
+    <audio id="keyc" src="sounds/keyc.mp3"></audio>
+  </footer>
+</body>
+</html>
